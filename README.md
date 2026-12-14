@@ -21,7 +21,7 @@ Analizador de piezas (gear) de **Epic Seven**: te dice si una pieza **sirve, es 
 </div>
 
 > **Proyecto de fans**, sin afiliación con Smilegate ni con Epic Seven. Open-source y sin fines de lucro.
-> **Tus piezas no se guardan ni se envían a ningún servidor**: todo se calcula en tu navegador.
+> **Tus piezas no se envían a ningún servidor**: todo se calcula en tu navegador. La app no tiene colección de piezas; solo recuerda en tu navegador la pieza que estás mejorando durante 12 horas.
 
 ---
 
