@@ -84,9 +84,6 @@ En cada mejora (+3, +6, +9, +12, +15) la pieza **gana una substat nueva** (si ti
 
 > ⚠️ Es una **estimación propia**, no un dato del juego: supone que todas las substats posibles salen con la misma probabilidad y que cada tirada vale un entero al azar entre su mínimo y su máximo. Los cortes (50 % y 25 %) y los umbrales del semáforo son una **propuesta** del autor y se pueden cambiar en `UMBRALES` y `PROYECCION` dentro de `index.html`.
 
-## ⚠️ Mejora masiva (no incluida en esta versión)
-
-La lectura de las **16 piezas** de la pantalla «Mejora masiva» necesita plantillas con los íconos del juego (arte de Smilegate), que **no se redistribuyen** en este repositorio. Sin ese archivo (`datos-iconos.js`) la función queda desactivada y el resto de la app funciona igual.
 
 ## 🗂️ Estructura
 
